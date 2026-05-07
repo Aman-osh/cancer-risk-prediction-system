@@ -1,0 +1,7 @@
+flask
+streamlit
+scikit-learn
+joblib
+requests
+pandas
+numpy
