@@ -1,7 +1,10 @@
-flask
 streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+sqlalchemy
 scikit-learn
 joblib
 requests
-pandas
-numpy
