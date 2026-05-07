@@ -48,3 +48,8 @@ Clone the repository
 
 ```bash
 git clone https://github.com/Aman-osh/cancer-risk-prediction-system.git
+
+## Application Screenshots
+<img width="1893" height="778" alt="pie chart predicting cancer" src="https://github.com/user-attachments/assets/c37a9578-3278-451a-84f2-2d2b96b8e265" />
+<img width="1904" height="851" alt="bar chart cancer prediction" src="https://github.com/user-attachments/assets/e6e7f109-18f1-4d68-8912-05b44f3a4f7c" />
+<img width="1904" height="900" alt="application predicting cancer" src="https://github.com/user-attachments/assets/89dd7264-57c6-42a6-b38d-e41c7b1d3d87" />
